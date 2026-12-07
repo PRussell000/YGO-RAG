@@ -1,0 +1,131 @@
+{
+ "data": [
+  {
+   "id": 10000001,
+   "name": "Gale Sprite & Ember Wisp",
+   "type": "Effect Monster",
+   "frameType": "effect",
+   "desc": "When a card or effect is activated that includes Special Summoning from the Deck (Quick Effect): You can discard this card; negate that activation. You can only use this effect of \"Gale Sprite & Ember Wisp\" once per turn.",
+   "race": "Fairy",
+   "attribute": "FIRE",
+   "level": 3,
+   "atk": 0,
+   "def": 1800,
+   "archetype": null,
+   "misc_info": [
+    {
+     "konami_id": 99001
+    }
+   ],
+   "ygoprodeck_url": "https://ygoprodeck.com/card/x1"
+  },
+  {
+   "id": 10000002,
+   "name": "Iron Sentinel",
+   "type": "Normal Monster",
+   "frameType": "normal",
+   "desc": "A guardian forged from the walls of a fallen fortress.",
+   "race": "Machine",
+   "attribute": "EARTH",
+   "level": 4,
+   "atk": 1600,
+   "def": 2000,
+   "misc_info": [
+    {
+     "konami_id": 99002
+    }
+   ]
+  },
+  {
+   "id": 10000003,
+   "name": "Iron Sentinel Prime",
+   "type": "Effect Monster",
+   "frameType": "effect",
+   "desc": "Cannot be Normal Summoned/Set. Must be Special Summoned by sending 1 \"Iron Sentinel\" you control to the GY.\n(1): If this card is Special Summoned: You can target 1 card your opponent controls; destroy it.\n(2): Once per turn, during the Damage Step (Quick Effect): You can pay 1000 LP; this card gains 1000 ATK until the end of this turn.",
+   "race": "Machine",
+   "attribute": "EARTH",
+   "level": 8,
+   "atk": 2800,
+   "def": 2500,
+   "misc_info": [
+    {
+     "konami_id": 99003
+    }
+   ]
+  },
+  {
+   "id": 10000004,
+   "name": "Echo of the Void",
+   "type": "Trap Card",
+   "frameType": "trap",
+   "race": "Counter",
+   "desc": "When your opponent activates a Spell Card: Pay half your LP; negate the activation, and if you do, banish it.",
+   "misc_info": [
+    {
+     "konami_id": 99004
+    }
+   ]
+  },
+  {
+   "id": 10000005,
+   "name": "Lantern Archive",
+   "type": "Spell Card",
+   "frameType": "spell",
+   "race": "Normal",
+   "desc": "Draw 2 cards, then discard 1 card.",
+   "misc_info": [
+    {
+     "konami_id": 99005
+    }
+   ]
+  },
+  {
+   "id": 10000006,
+   "name": "Tidecaller Oracle",
+   "type": "Effect Monster",
+   "frameType": "effect",
+   "desc": "You can only use each of the following effects of \"Tidecaller Oracle\" once per turn.\n(1): You can discard 1 WATER monster; add 1 \"Tidecaller\" Spell from your Deck to your hand.\n(2): If this card is sent to the GY: You can target 1 WATER monster in your GY; Special Summon it in Defense Position.\n\u25cf It cannot attack this turn.",
+   "race": "Aqua",
+   "attribute": "WATER",
+   "level": 4,
+   "atk": 1500,
+   "def": 1200,
+   "archetype": "Tidecaller",
+   "misc_info": [
+    {
+     "konami_id": 99006
+    }
+   ]
+  },
+  {
+   "id": 10000007,
+   "name": "Starlit Wyvern",
+   "type": "Synchro Monster",
+   "frameType": "synchro",
+   "desc": "1 Tuner + 1+ non-Tuner monsters\nOnce per turn: You can banish 1 card from your GY; this card gains 500 ATK.",
+   "race": "Dragon",
+   "attribute": "LIGHT",
+   "level": 7,
+   "atk": 2500,
+   "def": 2000,
+   "misc_info": [
+    {
+     "konami_id": 99007
+    }
+   ]
+  },
+  {
+   "id": 10000008,
+   "name": "Question",
+   "type": "Trap Card",
+   "frameType": "trap",
+   "race": "Normal",
+   "desc": "Your opponent names 1 monster; reveal it.",
+   "misc_info": [
+    {
+     "konami_id": 99008
+    }
+   ]
+  }
+ ]
+}

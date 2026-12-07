@@ -1,0 +1,15 @@
+# downloaded sources and the built index are reproducible; don't commit them
+/data/
+/index/
+eval/results/
+.env
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.vscode/
+.idea/

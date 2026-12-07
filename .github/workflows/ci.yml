@@ -1,0 +1,24 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      # CI skips the heavy embedding model: tests use a hashing embedder on
+      # invented fixture cards and a generated rulebook, so nothing is downloaded.
+      - name: Install (without sentence-transformers / torch)
+        run: |
+          grep -v -E "^(sentence-transformers|anthropic)" requirements.txt > ci-requirements.txt
+          pip install -r ci-requirements.txt
+      - run: ruff check .
+      - run: pytest -q

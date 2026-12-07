@@ -1,0 +1,205 @@
+body text size: 8.0   heading sizes -> levels: {50.0: 1, 20.4: 2, 18.0: 3, 15.0: 3, 13.4: 3, 13.0: 3, 12.8: 3, 12.4: 3, 12.0: 3, 11.7: 3, 11.4: 3, 11.1: 3, 10.0: 3, 9.5: 3}
+
+p  1  L3  size  15.0  bold  OFFICIAL RULEBOOK
+p  2  L3  size  10.0  bold  Getting Started
+p  2  L3  size  10.0  bold  Game Cards
+p  2  L3  size  10.0  bold  How to Play
+p  2  L3  size  10.0  bold  Battles and Chains
+p  2  L3  size  10.0  bold  Other Rules
+p  3  L3  size  10.0  bold  What is the Yu-Gi-Oh! TRADING CARD GAME?
+p  3  L3  size  10.0  bold  ABOUT THE GAME
+p  3  L3  size  10.0  bold  CREATE YOUR OWN DECK
+p  4  L4  size   8.0  bold  Additional items you may need
+p  4  L4  size   8.0  bold  Coin
+p  4  L4  size   8.0  bold  Dice
+p  4  L3  size  10.0  bold  Getting Started
+p  4  L4  size   8.0  bold  Side Deck ...........................................(0 to 15 cards)
+p  4  L4  size   8.0  bold  Extra Deck ..........................................(0 to 15 cards)
+p  4  L4  size   8.0  bold  Deck ................................................(40 to 60 cards)
+p  4  L4  size   9.0  bold  Things you need to Duel
+p  4  L4  size   9.0  bold  Things you need to Duel
+p  4  L4  size   8.0  bold  Counters
+p  4  L4  size   8.0  bold  Monster Tokens
+p  4  L4  size   8.0  bold  Calculator
+p  4  L4  size   8.0  bold  Card Sleeves
+p  5  L3  size  13.4  bold  THE GAME MAT
+p  5  L3  size  13.4  bold  THE GAME MAT
+p  6  L4  size   9.0  bold  Monster Cards
+p  6  L4  size   9.0  bold  Monster Cards
+p  6  L3  size  10.0  bold  Game Cards
+p  6  L3  size  10.0  bold  HOW TO READ A CARD
+p  7  L3  size  10.0  bold  WHAT IS A MONSTER CARD?
+p  7  L3  size  15.0        Normal Monsters
+p  7  L3  size  15.0        Effect Monsters
+p  7  L4  size   8.0  bold  Continuous Effect
+p  7  L4  size   8.0  bold  Ignition Effect
+p  7  L4  size   8.0  bold  Quick Effect
+p  7  L4  size   8.0  bold  Trigger Effect (including Flip)
+p  7  L3  size  10.0  bold  Continuous Effect
+p  8  L3  size  10.0  bold  Ignition Effect
+p  8  L3  size  10.0  bold  Quick Effect
+p  8  L3  size  10.0  bold  Trigger Effect
+p  8  L3  size  10.0  bold  Flip Effect
+p  9  L3  size  12.8  bold  HOW TO LINK SUMMON
+p  9  L3  size  11.1  bold  LINK MONSTERS
+p  9  L3  size  11.1  bold  LINK MONSTERS
+p 10  L3  size  12.8  bold  LINK MONSTER BONUSES
+p 10  L3  size  11.4  bold  MORE ABOUT LINK MONSTERS
+p 10  L3  size  11.4  bold  MORE ABOUT LINK MONSTERS
+p 11  L4  size   8.0  bold  Pendulum
+p 11  L4  size   8.0  bold  Monster
+p 11  L4  size   8.0  bold  Cards
+p 11  L4  size   8.0  bold  Monsters and Spells! They can
+p 11  L3  size  12.8  bold  HOW TO PENDULUM SUMMON
+p 11  L3  size  11.1  bold  PENDULUM MONSTER CARDS
+p 11  L3  size  11.1  bold  PENDULUM MONSTER CARDS
+p 12  L4  size   8.0  bold  Xyz Monsters (pronounced “ik-
+p 12  L4  size   8.0  bold  Xyz Monster whenever you
+p 12  L3  size  10.0  bold  Materials needed for an Xyz Summon
+p 12  L3  size  12.8  bold  HOW TO XYZ SUMMON
+p 12  L3  size  11.1  bold  XYZ MONSTERS
+p 12  L3  size  11.1  bold  XYZ MONSTERS
+p 13  L3  size  12.8  bold  HOW TO SYNCHRO SUMMON
+p 13  L4  size   8.0  bold  In order to Synchro Summon
+p 13  L4  size   8.0  bold  1 Tuner (look for “Tuner” next
+p 13  L3  size  11.1  bold  SYNCHRO MONSTERS
+p 13  L3  size  11.1  bold  SYNCHRO MONSTERS
+p 14  L3  size  12.8  bold  HOW TO RITUAL SUMMON
+p 14  L3  size  12.8  bold  HOW TO FUSION SUMMON
+p 14  L4  size   8.0  bold  Fusion Monsters are also placed
+p 14  L4  size   8.0  bold  Main Deck). They are Summoned
+p 14  L4  size   8.0  bold  Fusion
+p 14  L4  size   8.0  bold  Materials)
+p 14  L4  size   8.0  bold  Polymerization . They usually
+p 14  L4  size   8.0  bold  Fusion Summons require speci?c
+p 14  L3  size  11.1  bold  FUSION MONSTERS
+p 14  L3  size  11.1  bold  FUSION MONSTERS
+p 14  L3  size  11.1  bold  RITUAL MONSTERS
+p 14  L3  size  11.1  bold  RITUAL MONSTERS
+p 15  L4  size   9.0  bold  Summoning Monster Cards
+p 15  L4  size   9.0  bold  Summoning Monster Cards
+p 15  L4  size   8.0  bold  Normal Summon
+p 15  L4  size   8.0  bold  Flip Summon
+p 15  L4  size   8.0  bold  Special Summon
+p 15  L4  size   8.0  bold  Special Summon with a Card’s Effect
+p 15  L4  size   8.0  bold  Level 5, 6
+p 15  L4  size   8.0  bold  Level 7 or higher
+p 15  L4  size   8.0  bold  Normal Set
+p 15  L4  size   8.0  bold  Tribute Summon
+p 16  L4  size   9.0  bold  Spell & Trap Cards
+p 16  L4  size   9.0  bold  Spell & Trap Cards
+p 16  L3  size  10.0  bold  HOW TO READ A CARD
+p 17  L3  size  15.0        Spell Cards
+p 17  L3  size   9.5  bold  Normal Spell Cards
+p 17  L3  size   9.5  bold  Ritual Spell Cards
+p 17  L4  size   8.9  bold  Quick-Play Spell Cards
+p 17  L4  size   9.4  bold  Continuous Spell Cards
+p 18  L4  size   8.9  bold  Continuous Trap Cards
+p 18  L4  size   9.4  bold  Counter Trap Cards
+p 18  L4  size   9.4  bold  Normal Trap Cards
+p 18  L3  size  15.0        Trap Cards
+p 19  L3  size  10.0  bold  How to Play
+p 19  L4  size   9.0  bold  Let the Duel Begin!
+p 19  L4  size   9.0  bold  Let the Duel Begin!
+p 19  L4  size   9.0  bold  Preparing to Duel
+p 19  L4  size   9.0  bold  Preparing to Duel
+p 19  L4  size   8.0  bold  Victory Conditions
+p 20  L4  size   9.0  bold  Turn Structure
+p 20  L4  size   9.0  bold  Turn Structure
+p 20  L4  size   8.0  bold  Draw Phase
+p 20  L4  size   8.0  bold  Standby Phase
+p 20  L4  size   8.0  bold  Main Phase 1
+p 20  L4  size   8.0  bold  Battle Phase
+p 20  L4  size   8.0  bold  Main Phase 2
+p 20  L4  size   8.0  bold  End Phase
+p 20  L4  size   8.0  bold  2nd Player’s turn
+p 20  L4  size   9.0  bold  Standby Phase
+p 20  L4  size   9.0  bold  Draw Phase
+p 21  L4  size   9.0  bold  Battle Phase
+p 21  L4  size   9.0  bold  Main Phase 1
+p 21  L4  size   9.0  bold  Possible Actions in this Phase
+p 21  L4  size   9.0  bold  Start step
+p 21  L4  size   9.0  bold  Battle Step
+p 21  L4  size   9.0  bold  End Step
+p 21  L4  size   9.0  bold  Damage Step
+p 21  L3  size  12.0  bold  Flow of the
+p 21  L3  size  12.0  bold  Battle Phase
+p 22  L4  size   8.0  bold  Replay Rules during the Battle Step
+p 22  L4  size   8.0  bold  Start Step
+p 22  L4  size   8.0  bold  Battle Step
+p 22  L4  size   8.0  bold  Damage Step
+p 22  L4  size   8.0  bold  End Step
+p 23  L3  size  10.0  bold  Battles and Chains
+p 23  L4  size   9.0  bold  Monster Battle Rules
+p 23  L4  size   9.0  bold  Monster Battle Rules
+p 23  L4  size   9.0  bold  Main Phase 2
+p 23  L4  size   9.0  bold  End Phase
+p 23  L4  size   9.0  bold  Possible Actions in this Phase
+p 23  L4  size   9.0  bold  Actions in this Phase
+p 23  L4  size   9.0  bold  Possible Other Actions
+p 23  L3  size  10.0  bold  DAMAGE STEP RULES
+p 23  L4  size   8.0  bold  Limitations on Activating Cards
+p 23  L4  size   8.0  bold  Attacking a Face-Down Card
+p 23  L4  size   8.0  bold  Activation of a Flip Effect
+p 24  L4  size   9.0  bold  ATK of Attacking
+p 24  L4  size   9.0  bold  Monster
+p 24  L4  size   8.7  bold  ATK of Opponent’s
+p 24  L4  size   8.7  bold  Monster
+p 24  L4  size   9.0  bold  ATK of Attacking
+p 24  L4  size   9.0  bold  Monster
+p 24  L4  size   9.0  bold  DEF of Opponent’s
+p 24  L4  size   9.0  bold  Monster
+p 24  L4  size   9.0  bold  WIN
+p 24  L4  size   9.0  bold  TIE
+p 24  L4  size   9.0  bold  LOSE
+p 24  L4  size   9.0  bold  WIN
+p 24  L4  size   9.0  bold  TIE
+p 24  L4  size   9.0  bold  LOSE
+p 24  L4  size   9.0  bold  If Your Opponent Has No Monsters
+p 24  L3  size  10.0  bold  DETERMINING DAMAGE
+p 25  L4  size   9.0  bold  Chains and Spell Speed
+p 25  L4  size   9.0  bold  Chains and Spell Speed
+p 25  L3  size  10.0  bold  WHAT IS A CHAIN?
+p 25  L3  size  10.0  bold  SPELL SPEED
+p 25  L4  size   8.0  bold  Spell Speed 1
+p 25  L4  size   8.0  bold  Spell Speed 2
+p 25  L4  size   8.0  bold  Spell Speed 3
+p 25  L4  size   8.0  bold  Spell Speeds
+p 26  L4  size   8.0  bold  How a Chain Works
+p 26  L4  size   9.0  bold  Order of activation
+p 26  L4  size   9.0  bold  Order of resolution
+p 26  L3  size  10.0  bold  EXAMPLE OF A CHAIN
+p 26  L4  size   8.0  bold  Chain Link
+p 26  L4  size   8.0  bold  Chain Link
+p 26  L4  size   8.0  bold  Chain Link
+p 27  L3  size  10.0  bold  Other Rules
+p 27  L4  size   8.0  bold  Forbidden & Limited Cards
+p 27  L4  size   8.0  bold  Monster Tokens
+p 27  L3  size  10.0  bold  TURN PLAYER’S PRIORITY
+p 28  L4  size   8.0  bold  Public Knowledge
+p 28  L4  size   8.0  bold  If both players conduct actions simultaneously
+p 28  L4  size   8.0  bold  When multiple cards are activated simultaneously
+p 28  L4  size   8.0  bold  0 ATK monsters
+p 28  L4  size   8.0  bold  Rules vs. Card Effects
+p 28  L4  size   8.0  bold  Counters
+p 28  L4  size   8.0  bold  Actions which cannot be Chained to
+p 28  L4  size   8.0  bold  Xyz Materials
+p 28  L4  size   8.0  bold  Leaves the Field
+p 29  L4  size   9.0  bold  Glossary
+p 29  L4  size   9.0  bold  Glossary
+p 31  L3  size  12.0  bold  For further information on
+p 31  L3  size  12.0  bold  For general questions, Email us at
+p 31  L3  size  12.0  bold  For further information on
+p 31  L3  size  12.0  bold  For general questions, Email us at
+p 31  L3  size  12.0  bold  For a complete Rulebook, visit
+p 31  L3  size  12.0  bold  For a complete Rulebook, visit
+p 31  L3  size  12.0  bold  For a complete Rulebook, visit
+p 31  L3  size  12.0  bold  For a complete Rulebook, visit
+p 31  L3  size  11.7  bold  To watch the Link Summoning
+p 31  L3  size  11.7  bold  Tutorial, visit
+p 31  L3  size  11.7  bold  To watch the Link Summoning
+p 31  L3  size  11.7  bold  Tutorial, visit
+p 31  L3  size  11.7  bold  To watch the Link Summoning
+p 31  L3  size  11.7  bold  Tutorial, visit
+p 31  L3  size  11.7  bold  To watch the Link Summoning
+p 31  L3  size  11.7  bold  Tutorial, visit

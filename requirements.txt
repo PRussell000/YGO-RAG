@@ -1,0 +1,14 @@
+requests>=2.31
+numpy>=1.26
+pymupdf>=1.24           # rulebook PDF parsing
+sentence-transformers>=3.0   # embeddings + optional cross-encoder re-ranking (pulls in PyTorch; CPU is fine)
+faiss-cpu>=1.8          # vector index
+rank-bm25>=0.2.2        # keyword search
+rapidfuzz>=3.6          # fuzzy card-name matching
+
+# Optional: Claude as the answer model (YGO_LLM=anthropic)
+anthropic>=0.40
+
+# dev
+pytest>=8
+ruff>=0.6
